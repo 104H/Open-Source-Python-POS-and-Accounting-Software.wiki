@@ -11,4 +11,3 @@ Screenshots below describe the software. For more information read the README.md
 <a href="https://ibb.co/d50Ojo"><img src="https://preview.ibb.co/iqV0VT/Screenshot_from_2018_06_23_22_50_06.png" alt="Screenshot_from_2018_06_23_22_50_06" border="0"></a>
 <a href="https://ibb.co/bRESAT"><img src="https://preview.ibb.co/eG0dH8/Screenshot_from_2018_06_23_22_50_01.png" alt="Screenshot_from_2018_06_23_22_50_01" border="0"></a>
 <a href="https://ibb.co/c6Nsc8"><img src="https://preview.ibb.co/bL45x8/Screenshot_from_2018_06_23_22_48_50.png" alt="Screenshot_from_2018_06_23_22_48_50" border="0"></a>
-<a href="https://ibb.co/cVH3jo"><img src="https://preview.ibb.co/kDFpPo/Screenshot_from_2018_06_21_22_16_42.png" alt="Screenshot_from_2018_06_21_22_16_42" border="0"></a>
